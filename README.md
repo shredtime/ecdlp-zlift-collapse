@@ -4,7 +4,7 @@ Standalone, zero-dependency Python verification suite and self-contained pure La
 
 ## Repository Contents
 
-- [`main.tex`](main.tex) — Complete self-contained LaTeX source (restored display equations, `booktabs` tables, proofs, propositions, remarks, conclusion, and 16-entry bibliography; zero Google Docs copy-paste artifacts).
+- [`main.tex`](main.tex) — Complete self-contained LaTeX source (restored display equations, `booktabs` tables, proofs, propositions, remarks, conclusion, and 16-entry bibliography.).
 - [`scripts/audit_v3_final.py`](scripts/audit_v3_final.py) — Standalone Python stdlib verification suite certifying Gates 1–3 with `EXIT 0`.
 - [`audit_v3_5_results.json`](audit_v3_5_results.json) — Exact machine-generated JSON output emitted by `scripts/audit_v3_final.py`.
 
