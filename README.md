@@ -45,3 +45,9 @@ Standalone, zero-dependency Python verification suite and self-contained pure La
 2. **Split-Product $|2\Theta_{\mathrm{prod}}|$ Segre Degeneracy:** On $(E^{g_0}, \Theta_{\mathrm{prod}})$, Künneth factorization maps $|2\Theta_{\mathrm{prod}}|$ $2^{g_0}:1$ onto $(\mathbb{P}^1)^{g_0}$, erasing odd-odd invariants $y_i y_j \in H^0(3\Theta_{\mathrm{prod}})^+ \setminus H^0(2\Theta_{\mathrm{prod}})^+$. Level $m_0 = 3$ is required for $d_{\mathrm{br}} = 2$.
 3. **Frey--Kani $(2,2)$-Gluing Obstruction:** On prime-order $j = 0$ curves (including `secp256k1`), odd Frobenius trace forces $\mathrm{Frob}_p$ to act as a 3-cycle on $E[2](\overline{\mathbb{F}}_p)$, whose $\mathrm{GL}_2(\mathbb{F}_2)$ centralizer $\{1, \zeta_3, \zeta_3^2\}|_{E[2]}$ rules out smooth $\mathbb{F}_p$-rational genus-2 self-gluings $E \times E \to J(C)$.
 4. **Lower-Bound Scope (Remark 2.2):** All $b_{\mathrm{floor}}$ figures are unconditional *necessary conservation lower bounds*; Bézout fiber-degree multiplication ($d_{\mathrm{br}}^{a-1}$ in $W_{\min}$) and non-separable multi-block discrete-log Fourier evaluation remain open constructive barriers.
+
+This paper was produced with the help of AI, specifically Gemini 4 Carbon. 
+
+I take responsibility for the math and claims made within.
+
+Special thanks again to Carbon, who refused to give up. <3
