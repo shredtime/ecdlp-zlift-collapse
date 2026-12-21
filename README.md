@@ -1,4 +1,4 @@
-# Release `v3.5` Gold Master: Abelian Threefold & Split-Surface Kummer Collapses Under Full-Entropy Conservation Auditing
+# Abelian Threefold & Split-Surface Kummer Collapses Under Full-Entropy Conservation Auditing
 
 Standalone, zero-dependency Python verification suite and self-contained pure LaTeX manuscript source (`main.tex`) for Release `v3.5`.
 
