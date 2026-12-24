@@ -1,5 +1,7 @@
 # Abelian Threefold & Split-Surface Kummer Collapses Under Full-Entropy Conservation Auditing
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25614381.svg)](https://doi.org/10.5281/zenodo.25614381)
+
 Standalone, zero-dependency Python verification suite and self-contained pure LaTeX manuscript source (`main.tex`) for Release `v3.5`.
 
 ## Repository Contents
